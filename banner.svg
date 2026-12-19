@@ -1,39 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Md. Sajedur Rahman, Aspiring AI and Software Engineer, Flutter Mobile App Developer">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Md. Sajedur Rahman, Aspiring AI and Software Engineer, Flutter Mobile App Developer">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#07182b"/>
-      <stop offset="45%" stop-color="#02569B"/>
-      <stop offset="100%" stop-color="#13B9FD"/>
+      <stop offset="0%" stop-color="#0f0c29"/>
+      <stop offset="35%" stop-color="#302b63"/>
+      <stop offset="68%" stop-color="#02569B"/>
+      <stop offset="100%" stop-color="#00c9a7"/>
     </linearGradient>
-    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+    <linearGradient id="gold" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#54C5F8"/>
-      <stop offset="100%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#ffd166"/>
+      <stop offset="100%" stop-color="#ff7eb6"/>
     </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </radialGradient>
   </defs>
-  <rect width="1200" height="320" rx="24" fill="url(#bg)"/>
-  <circle cx="1080" cy="-40" r="180" fill="#ffffff" opacity="0.08"/>
-  <circle cx="1150" cy="280" r="140" fill="#ffffff" opacity="0.07"/>
-  <circle cx="80" cy="300" r="120" fill="#ffffff" opacity="0.05"/>
-  <g fill="none" stroke="#ffffff" stroke-opacity="0.18" stroke-width="1.5">
-    <path d="M850 70 L950 130 L1060 80 L1140 150"/>
-    <path d="M880 230 L980 180 L1080 240"/>
+  <rect width="1200" height="340" rx="26" fill="url(#bg)"/>
+  <circle cx="600" cy="150" r="330" fill="url(#glow)"/>
+  <circle cx="1080" cy="-50" r="190" fill="#ff7eb6" opacity="0.14"/>
+  <circle cx="1150" cy="300" r="150" fill="#00e5ff" opacity="0.14"/>
+  <circle cx="70" cy="320" r="140" fill="#7c4dff" opacity="0.18"/>
+  <circle cx="120" cy="40" r="90" fill="#ffd166" opacity="0.10"/>
+  <g fill="none" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.5">
+    <path d="M830 60 L940 125 L1055 70 L1145 145"/>
+    <path d="M860 250 L970 195 L1080 260"/>
+    <path d="M60 90 L150 150 L70 230"/>
   </g>
-  <g fill="#ffffff">
-    <circle cx="850" cy="70" r="5" opacity="0.8"/><circle cx="950" cy="130" r="5" opacity="0.8"/>
-    <circle cx="1060" cy="80" r="5" opacity="0.8"/><circle cx="1140" cy="150" r="5" opacity="0.8"/>
-    <circle cx="880" cy="230" r="4" opacity="0.6"/><circle cx="980" cy="180" r="4" opacity="0.6"/>
-    <circle cx="1080" cy="240" r="4" opacity="0.6"/>
+  <g>
+    <circle cx="830" cy="60" r="6" fill="#54C5F8"/><circle cx="940" cy="125" r="6" fill="#ffd166"/>
+    <circle cx="1055" cy="70" r="6" fill="#ff7eb6"/><circle cx="1145" cy="145" r="6" fill="#00e5a0"/>
+    <circle cx="860" cy="250" r="5" fill="#ffffff" opacity="0.85"/><circle cx="970" cy="195" r="5" fill="#54C5F8"/>
+    <circle cx="1080" cy="260" r="5" fill="#ffd166"/><circle cx="60" cy="90" r="5" fill="#ff7eb6"/>
+    <circle cx="150" cy="150" r="5" fill="#00e5ff"/><circle cx="70" cy="230" r="5" fill="#ffd166"/>
   </g>
-  <text x="600" y="112" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="54" font-weight="700" fill="#ffffff">Md. Sajedur Rahman</text>
-  <rect x="470" y="132" width="260" height="4" rx="2" fill="url(#accent)"/>
-  <text x="600" y="178" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="27" font-weight="600" fill="#eaf7ff">Aspiring AI &amp; Software Engineer</text>
-  <text x="600" y="216" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" fill="#d7f0ff">Flutter Mobile App Developer</text>
-  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="600">
-    <rect x="382" y="244" width="128" height="38" rx="19" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.35"/>
-    <text x="446" y="269" text-anchor="middle" fill="#ffffff">Flutter</text>
-    <rect x="526" y="244" width="148" height="38" rx="19" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.35"/>
-    <text x="600" y="269" text-anchor="middle" fill="#ffffff">AI / ML</text>
-    <rect x="690" y="244" width="128" height="38" rx="19" fill="#ffffff" fill-opacity="0.16" stroke="#ffffff" stroke-opacity="0.35"/>
-    <text x="754" y="269" text-anchor="middle" fill="#ffffff">Dart</text>
+  <text x="600" y="118" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="56" font-weight="800" letter-spacing="0.5" fill="#ffffff">Md. Sajedur Rahman</text>
+  <rect x="455" y="140" width="290" height="5" rx="2.5" fill="url(#gold)"/>
+  <text x="600" y="190" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#ffe9a8">Aspiring AI &amp; Software Engineer</text>
+  <text x="600" y="230" text-anchor="middle" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="25" font-weight="600" fill="#d9f6ff">Flutter Mobile App Developer</text>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" font-weight="700">
+    <rect x="368" y="258" width="136" height="40" rx="20" fill="#02569B" fill-opacity="0.55" stroke="#54C5F8" stroke-opacity="0.8"/>
+    <text x="436" y="284" text-anchor="middle" fill="#ffffff">📱 Flutter</text>
+    <rect x="520" y="258" width="160" height="40" rx="20" fill="#5e35b1" fill-opacity="0.55" stroke="#ff7eb6" stroke-opacity="0.8"/>
+    <text x="600" y="284" text-anchor="middle" fill="#ffffff">🤖 AI / ML</text>
+    <rect x="696" y="258" width="136" height="40" rx="20" fill="#00897b" fill-opacity="0.55" stroke="#00e5a0" stroke-opacity="0.8"/>
+    <text x="764" y="284" text-anchor="middle" fill="#ffffff">💙 Dart</text>
   </g>
 </svg>
