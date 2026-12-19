@@ -69,8 +69,8 @@ const sajid = {
 | [MangoFusionNet](https://github.com/researchersajid/MangoFusionNet) | Deep learning framework for mango variety classification | Python, AI/ML |
 | [mangoFusionNetMobileApp](https://github.com/researchersajid/mangoFusionNetMobileApp) | Flutter mobile app companion for the MangoFusionNet idea | Flutter, Dart |
 | [Task Manager App](https://github.com/researchersajid/task_manager_app_assignment) | Task manager mobile application (Ostad project) | Flutter, Dart |
-| [Eye Rest — eye-alarm](https://github.com/researchersajid/eye-alarm) | Eye-rest reminder web app | TypeScript, Vite, Tailwind CSS |
-| [Portfolio](https://github.com/researchersajid/sajid-portfolio) | My personal portfolio website — [live site](https://researchersajid.vercel.app) | TypeScript, Vite |
+| [Eye Rest — eye-alarm](https://github.com/researchersajid/eye-alarm) | Eye-rest reminder web app | Vite, Tailwind CSS |
+| [Portfolio](https://github.com/researchersajid/sajid-portfolio) | My personal portfolio website — [live site](https://researchersajid.vercel.app) | Vite |
 
 <p align="center">
   <a href="https://github.com/researchersajid/ecommerce-app">
@@ -104,7 +104,7 @@ const sajid = {
 ### 🌐 Web Development
 
 <p align="left">
-  <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+
   <img src="https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E" alt="JavaScript" />
   <img src="https://img.shields.io/badge/HTML5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
   <img src="https://img.shields.io/badge/CSS3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
