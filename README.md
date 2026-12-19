@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg?v=previous" alt="Md. Sajedur Rahman — Aspiring AI & Software Engineer, Flutter Mobile App Developer" width="100%" />
+  <img src="banner-previous.svg" alt="Md. Sajedur Rahman — Aspiring AI & Software Engineer, Flutter Mobile App Developer" width="100%" />
 </p>
 
 <h1 align="center">Hi 👋, I'm Md. Sajedur Rahman</h1>
