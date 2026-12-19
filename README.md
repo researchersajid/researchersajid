@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="banner.svg" alt="Md. Sajedur Rahman — Aspiring AI & Software Engineer, Flutter Mobile App Developer" width="100%" />
+</p>
+
 <h1 align="center">Hi 👋, I'm Md. Sajedur Rahman</h1>
 
 <p align="center">
@@ -11,12 +15,9 @@
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/researchersajid/EngineerSajid/main/channels4_banner.jpg" alt="Md. Sajedur Rahman banner" />
-</p>
-
-<p align="center">
   <img src="https://komarev.com/ghpvc/?username=researchersajid&label=Profile%20views&color=02569B&style=flat" alt="researchersajid profile views" />
   <img src="https://img.shields.io/github/followers/researchersajid?label=Followers&style=social" alt="GitHub followers" />
+  <img src="https://img.shields.io/badge/Dhaka-Bangladesh-02569B?style=flat&logo=googlemaps&logoColor=white" alt="Dhaka, Bangladesh" />
 </p>
 
 ---
@@ -30,16 +31,19 @@ const sajid = {
   focus: ["Flutter Mobile Apps", "Applied AI/ML", "Computer Vision"],
   education: "BSc in CSE (AI), BUBT",
   location: "Dhaka, Bangladesh",
-  currently: "Improving Flutter and AI skills through project-based learning (Ostad)",
+  training: "Flutter Mobile App Development — Ostad",
+  currently: "Building Flutter apps and AI projects, learning every day",
   motto: "Always learning, always building"
 };
 ```
 
-- 📱 Most of my repositories are **Flutter mobile app** projects and assignments
-- 🤖 I also build **AI/ML and computer vision** projects, like MangoFusionNet
+- 📱 Most of my repositories are **Flutter mobile app** projects and Ostad assignments — Flutter is my main focus
+- 🤖 I also build **AI/ML and computer vision** projects, like MangoFusionNet for mango variety classification
+- 🛍️ Recent work: **Glowora**, a Flutter skincare e-commerce app with browse, wishlist, bag, checkout and orders
 - 🎓 BSc in CSE (AI) — Bangladesh University of Business & Technology (BUBT)
-- 🌱 Currently strengthening Flutter app architecture, UI skills, and applied AI
-- 🎯 Looking for opportunities to grow as a Flutter / AI software engineer
+- 🌱 Currently strengthening Flutter app architecture, UI skills, and applied AI through project-based learning
+- 🎯 Looking for opportunities to grow as a Flutter mobile app / AI software engineer
+- 💬 Ask me about Flutter, Dart, and my AI projects — feedback is always welcome
 
 ### 🌐 Socials
 
